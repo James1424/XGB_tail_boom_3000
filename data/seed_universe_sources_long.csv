@@ -6,7 +6,6 @@ ABBV,SPY,large_cap_core,3.0,wikipedia_sp500
 ACN,SPY,large_cap_core,3.0,wikipedia_sp500
 ADBE,SPY,large_cap_core,3.0,wikipedia_sp500
 AMD,SPY,large_cap_core,3.0,wikipedia_sp500
-AES,SPY,large_cap_core,3.0,wikipedia_sp500
 AFL,SPY,large_cap_core,3.0,wikipedia_sp500
 A,SPY,large_cap_core,3.0,wikipedia_sp500
 APD,SPY,large_cap_core,3.0,wikipedia_sp500
@@ -61,7 +60,6 @@ BAX,SPY,large_cap_core,3.0,wikipedia_sp500
 BDX,SPY,large_cap_core,3.0,wikipedia_sp500
 BRK-B,SPY,large_cap_core,3.0,wikipedia_sp500
 BBY,SPY,large_cap_core,3.0,wikipedia_sp500
-TECH,SPY,large_cap_core,3.0,wikipedia_sp500
 BIIB,SPY,large_cap_core,3.0,wikipedia_sp500
 BLK,SPY,large_cap_core,3.0,wikipedia_sp500
 BX,SPY,large_cap_core,3.0,wikipedia_sp500
@@ -393,6 +391,7 @@ RSG,SPY,large_cap_core,3.0,wikipedia_sp500
 RMD,SPY,large_cap_core,3.0,wikipedia_sp500
 RVTY,SPY,large_cap_core,3.0,wikipedia_sp500
 HOOD,SPY,large_cap_core,3.0,wikipedia_sp500
+RKT,SPY,large_cap_core,3.0,wikipedia_sp500
 ROK,SPY,large_cap_core,3.0,wikipedia_sp500
 ROL,SPY,large_cap_core,3.0,wikipedia_sp500
 ROP,SPY,large_cap_core,3.0,wikipedia_sp500
@@ -407,6 +406,7 @@ SLB,SPY,large_cap_core,3.0,wikipedia_sp500
 STX,SPY,large_cap_core,3.0,wikipedia_sp500
 SRE,SPY,large_cap_core,3.0,wikipedia_sp500
 NOW,SPY,large_cap_core,3.0,wikipedia_sp500
+SN,SPY,large_cap_core,3.0,wikipedia_sp500
 SHW,SPY,large_cap_core,3.0,wikipedia_sp500
 SPG,SPY,large_cap_core,3.0,wikipedia_sp500
 SKYD,SPY,large_cap_core,3.0,wikipedia_sp500

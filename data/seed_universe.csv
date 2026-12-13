@@ -70,7 +70,6 @@ ADP,1,3.0,1,SPY,large_cap_core,1,0
 ADSK,1,3.0,1,SPY,large_cap_core,1,0
 AEE,1,3.0,1,SPY,large_cap_core,1,0
 AEP,1,3.0,1,SPY,large_cap_core,1,0
-AES,1,3.0,1,SPY,large_cap_core,1,0
 AFL,1,3.0,1,SPY,large_cap_core,1,0
 AIG,1,3.0,1,SPY,large_cap_core,1,0
 AIZ,1,3.0,1,SPY,large_cap_core,1,0
@@ -418,6 +417,7 @@ REG,1,3.0,1,SPY,large_cap_core,1,0
 REGN,1,3.0,1,SPY,large_cap_core,1,0
 RF,1,3.0,1,SPY,large_cap_core,1,0
 RJF,1,3.0,1,SPY,large_cap_core,1,0
+RKT,1,3.0,1,SPY,large_cap_core,1,0
 RL,1,3.0,1,SPY,large_cap_core,1,0
 RMD,1,3.0,1,SPY,large_cap_core,1,0
 ROK,1,3.0,1,SPY,large_cap_core,1,0
@@ -435,6 +435,7 @@ SHW,1,3.0,1,SPY,large_cap_core,1,0
 SJM,1,3.0,1,SPY,large_cap_core,1,0
 SKYD,1,3.0,1,SPY,large_cap_core,1,0
 SLB,1,3.0,1,SPY,large_cap_core,1,0
+SN,1,3.0,1,SPY,large_cap_core,1,0
 SNA,1,3.0,1,SPY,large_cap_core,1,0
 SNDK,1,3.0,1,SPY,large_cap_core,1,0
 SNPS,1,3.0,1,SPY,large_cap_core,1,0
@@ -457,7 +458,6 @@ SYY,1,3.0,1,SPY,large_cap_core,1,0
 T,1,3.0,1,SPY,large_cap_core,1,0
 TDG,1,3.0,1,SPY,large_cap_core,1,0
 TDY,1,3.0,1,SPY,large_cap_core,1,0
-TECH,1,3.0,1,SPY,large_cap_core,1,0
 TEL,1,3.0,1,SPY,large_cap_core,1,0
 TFC,1,3.0,1,SPY,large_cap_core,1,0
 TGT,1,3.0,1,SPY,large_cap_core,1,0
